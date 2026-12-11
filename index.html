@@ -17,7 +17,7 @@
     .btn{display:inline-block;padding:13px 24px;background:#76c9f2;color:#09213b;text-decoration:none;font-weight:bold;border-radius:8px;margin-right:12px;margin-bottom:12px}.btn.alt{background:transparent;border:1px solid #a9c5df;color:white}
     main{max-width:1100px;margin:auto;padding:60px 25px}section{margin-bottom:75px}h2{font-size:30px;margin:0 0 18px;color:#102743}h2:after{content:"";display:block;width:55px;height:4px;background:#4da6df;margin-top:10px;border-radius:4px}.intro{max-width:850px;color:#43556b}
     .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:25px}.card,.project{background:white;border:1px solid #e0e8f1;border-radius:15px;padding:26px;box-shadow:0 10px 25px #12345a0a}.card h3{margin:0 0 8px;color:#173e68}.card p{margin:0;color:#53647a;font-size:15px}
-    .project{border-left:5px solid #4da6df}.tag{display:inline-block;background:#e9f4fd;color:#17517d;border-radius:25px;padding:5px 12px;font-size:12px;font-weight:bold;margin:5px 6px 5px 0}.project h3{font-size:24px;color:#153b63;margin:12px 0}.project p,.project li{color:#45586d}.project ul{padding-left:22px}.small{font-size:13px;color:#6c7c8c}
+    .project{border-left:5px solid #4da6df;margin:24px 0}.project .eyebrow{color:#126576}.project a:focus-visible,nav a:focus-visible{outline:3px solid #eabf76;outline-offset:4px}.project-link{display:inline-block;padding:10px 16px;background:#007b79;color:white;border-radius:8px;text-decoration:none;font-weight:bold}.project-nav{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}.project-nav a{background:#e5edf5;color:#153b63;text-decoration:none;padding:8px 13px;border-radius:8px;font-size:14px;font-weight:bold}.tag{display:inline-block;background:#e9f4fd;color:#17517d;border-radius:25px;padding:5px 12px;font-size:12px;font-weight:bold;margin:5px 6px 5px 0}.project h3{font-size:24px;color:#153b63;margin:12px 0}.project p,.project li{color:#45586d}.project ul{padding-left:22px}.small{font-size:13px;color:#6c7c8c}
     footer{background:#0b1930;color:#cbd9e8;text-align:center;padding:32px 20px;font-size:14px}footer a{color:#9bdcff}
     @media(max-width:700px){nav{align-items:flex-start;flex-direction:column}.hero{padding:70px 25px 85px}.cards{grid-template-columns:1fr}nav .links{gap:14px}.hero p{font-size:17px}}
   </style>
@@ -35,7 +35,8 @@
   <main>
     <section id="about">
       <h2>About Me</h2>
-      <p class="intro">I'm Julieth Robles, a graduate student pursuing a Master of Science in Artificial Intelligence with a specialization in Data Analytics at Indiana Wesleyan University. My background in finance and international commerce shapes my interest in applying AI and business analytics to practical organizational challenges. This portfolio documents my learning, projects, and professional development.</p>
+      <p class="intro">I'm Julieth Robles, a graduate student pursuing a Master of Science in Artificial Intelligence with a specialization in Data Analytics at Indiana Wesleyan University. My background in finance and international commerce shapes my interest in applying AI and business analytics to practical organizational challenges. This portfolio documents my learning, projects, and professional development. My goal is to help organizations translate data and AI into practical, responsible decisions, particularly in finance, energy and other data-driven industries.</p>
+      <p class="intro"><strong>Who this portfolio is for:</strong> Recruiters, hiring managers, and business and technology professionals seeking an emerging AI and data analytics professional with a finance background.</p>
     </section>
     <section id="skills">
       <h2>Areas of Focus</h2>
@@ -47,7 +48,9 @@
     </section>
     <section id="projects">
       <h2>Featured Projects</h2>
-      <article class="project">
+      <p class="intro">Five course artifacts show my progression from AI prototyping and language-model foundations to responsible evaluation, industrial data readiness, and machine learning in financial services. Each project explains the objective, evidence, skills, business value and limitations.</p>
+      <div class="project-nav" aria-label="Jump to an artifact"><a href="#artifact-1">01 · AI assistant</a><a href="#artifact-2">02 · LLM foundations</a><a href="#artifact-3">03 · AI evaluation</a><a href="#artifact-4">04 · Energy</a><a href="#artifact-5">05 · Credit risk</a></div>
+      <article class="project" id="artifact-1">
         <div class="eyebrow">Artifact 01 · AI Lab</div>
         <h3>Smart Business Analytics Assistant</h3>
         <p><a href="artifact-1.html" style="display:inline-block;padding:10px 16px;background:#007b79;color:white;border-radius:8px;text-decoration:none;font-weight:bold">Explore interactive project ↗</a></p>
@@ -62,22 +65,47 @@
         <p><a href="https://chatgpt.com/share/6ae764f9-7bac-83e9-8107-63206963759b" target="_blank" rel="noopener noreferrer">View AI Lab project evidence ↗</a></p>
         <p class="small">The scenarios were hypothetical; this prototype has not been validated with real customer data. Further improvements and testing are planned.</p>
       </article>
-      <article class="project" style="margin-top:24px">
+      <article class="project" id="artifact-2">
+        <div class="eyebrow">Artifact 02 · Generative AI Foundations</div>
+        <h3>Understanding Large Language Models</h3>
+        <p><strong>Objective:</strong> Understand token prediction, training coverage and why confident responses can still be incorrect.</p>
+        <p><strong>Process and tools:</strong> Professor Predict interactive exercise in ChatGPT; sentence completion, explanation of the learning mechanism and reflection on data coverage.</p>
+        <p><strong>Business value:</strong> Explain AI limitations to stakeholders and identify when verified information or extra tools are needed.</p>
+        <div><span class="tag">LLM Fundamentals</span><span class="tag">Training Data</span><span class="tag">Generative AI</span></div>
+        <p><a href="artifact-2.html" class="project-link">Explore project ↗</a></p>
+        <p class="small">Qualitative learning exercise; no model was trained. Artifact 03 examines practical task suitability rather than training mechanisms.</p>
+      </article>
+      <article class="project" id="artifact-3">
         <div class="eyebrow">Artifact 03 · Machine Learning Fundamentals</div>
         <h3>Evaluating AI Capabilities and Limitations</h3>
         <p><a href="artifact-3.html" style="display:inline-block;padding:10px 16px;background:#007b79;color:white;border-radius:8px;text-decoration:none;font-weight:bold">Explore interactive project ↗</a></p>
-        <p>A qualitative assessment of ten tasks, identifying suitable uses of large language models, limitations and appropriate verification methods.</p>
+        <p><strong>Objective:</strong> A qualitative assessment of ten tasks, identifying suitable uses of large language models, limitations and appropriate verification methods.</p>
+        <p><strong>Process and tools:</strong> Classified tasks using a guided AI exercise and identified what external evidence or human review is necessary.</p>
+        <p><strong>Business value:</strong> Helps teams set realistic expectations, reduce reliance on unsupported outputs and choose the right tools for each decision.</p>
         <div><span class="tag">Responsible AI</span><span class="tag">LLM Evaluation</span><span class="tag">Critical Thinking</span></div>
+        <p class="small">Qualitative task assessment, not a comparative performance benchmark.</p>
         <p><a href="https://github.com/juliethrobles/rtifact-3-README.md" target="_blank" rel="noopener noreferrer">View full project ↗</a></p>
       </article>
-      <article class="project" style="margin-top:24px">
+      <article class="project" id="artifact-4">
         <div class="eyebrow">Artifact 04 · Energy | Oil &amp; Gas</div>
         <h3>AI Data Readiness for Predictive Maintenance in Oil &amp; Gas</h3>
         <p>An AI-assisted educational case study adapted from Data Challenge Scenarios for energy industry professionals. It proposes a framework for industrial data quality, risk assessment, security and governance before model development.</p>
         <p><strong>Business objective:</strong> Support reliable predictive maintenance planning for pumps and compressors.</p>
         <div><span class="tag">Machine Learning</span><span class="tag">Data Quality</span><span class="tag">Oil &amp; Gas</span><span class="tag">Responsible AI</span></div>
-        <p><a href="artifact-4.html">View case study ↗</a></p>
+        <p><strong>Process and tools:</strong> Proposed sensor-data quality checks, temporal validation, risk indicators and governance controls.</p>
+        <p><strong>Potential business value:</strong> More reliable maintenance planning and clearer operational risk decisions; potential benefits have not been measured.</p>
+        <p><a href="artifact-4.html" class="project-link">Explore case study ↗</a></p>
         <p class="small">Hypothetical scenario; no real industrial dataset or trained model was used.</p>
+      </article>
+      <article class="project" id="artifact-5">
+        <div class="eyebrow">Artifact 05 · Finance | Machine Learning</div>
+        <h3>Machine Learning for Loan Default Prediction</h3>
+        <p><strong>Objective:</strong> Review a published loan default model and assess its validation, fairness and monitoring implications for financial institutions.</p>
+        <p><strong>Process and tools:</strong> AI-assisted literature review, comparison of supervised learning methods, analysis of published model metrics, and a proposed leakage-safe validation and monitoring plan.</p>
+        <p><strong>Business value:</strong> Connects credit risk, responsible lending and data science to support informed decisions.</p>
+        <div><span class="tag">Credit Risk</span><span class="tag">Supervised Learning</span><span class="tag">Model Validation</span><span class="tag">Ethical AI</span></div>
+        <p><a href="artifact-5.html" class="project-link">Explore case study ↗</a></p>
+        <p class="small">Published study review; the model results belong to the original researchers. No new model was trained.</p>
       </article>
     </section>
   </main>
